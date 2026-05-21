@@ -9,6 +9,9 @@ public class Main {
 
     public static void main(String[] args) {
 
+        System.out.println(
+                "Bienvenue dans notre boutique en ligne !"
+        );
         Product tshirt = new Product(
                 new SKU("TSHIRT-001"),
                 "T-Shirt Nike",
